@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="zaglavlje">
+    <nav class="navigacija">
+      <h1 class="ime-sajta">Veljko Vujakovic</h1>
+      <ul class="meni">
+        <li><a href="#studije">Studije slučaja</a></li>
+        <li><a href="#iskustva">Iskustva</a></li>
+        <li><a href="#radovi">Radovi</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+
+    <section class="uvod">
+      <div class="opis">
+        <h2>Veljko Vujakovic</h2>
+        <p> Ja sam Veljko Vujaković. Ovo je moj prvi portfolio.
+ .</p>
+        <a href="#kontakt" class="dugme">Kontaktiraj me</a>
+      </div>
+      <div class="slika">
+        <img src="Slike/slika1.jpg" alt="Moja slika">
+      </div>
+    </section>
+  </header>
+
+  <section id="studije" class="studije">
+    <h2>Projekti</h2>
+    <p>Rešavanje pravih poslovnih problema i kreiranje korisničkih iskustava.</p>
+
+    <div class="projekat">
+      <img src="Slike/sajt1.png" alt="Sajt za prodaju auta">
+      <h3>AutoMarket</h3>
+      <p>Jednostavan i efikasan sajt za prodaju automobila sa fokusom na preglednost i brzinu.</p>
+      <a href="#" class="dugme">Pogledaj studiju →</a>
+    </div>
+
+    <div class="projekat">
+      <img src="Slike/Santorini.png" alt="Turistička agencija">
+      <h3>TravelTime</h3>
+      <p>Moderna početna stranica za turističku agenciju sa interaktivnim prikazom destinacija.</p>
+      <a href="#" class="dugme">Pogledaj studiju →</a>
+    </div>
+  </section>
+
+  <section id="iskustva" class="iskustva">
+    <h2>Iskustva</h2>
+    <p>Utisci i podrška tokom mog razvoja.</p>
+
+    <div class="iskustvo">
+      <img src="Slike/mentor.png" alt="Tomislav mentor" class="profilna">
+      <h3>Tomislav</h3>
+      <p>Tomislav mi je  mentor i pruža  ogromnu podršku. Njegovo znanje i strpljenje su neprocenjivi.</p>
+
+
+    </div>
+  </section>
+  <section id="kontakt" class="kontakt">
+    <h2>Kontaktiraj me</h2>
+    <form>
+      <label for="ime">Ime</label>
+      <input type="text" id="ime" name="ime" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="poruka">Poruka</label>
+      <textarea id="poruka" name="poruka" rows="5" required></textarea>
+
+      <button type="submit" class="dugme">Pošalji</button>
+    </form>
+  </section>
+  <footer class="futer">
+    <p>&copy; 2025Veljko Vujakovic. Sva prava zadržana.</p>
+  </footer>
+
+</body>
+</html>

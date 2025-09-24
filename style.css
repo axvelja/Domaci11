@@ -1,0 +1,101 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #111;
+  color: #fff;
+}
+.zaglavlje {
+  background-color: #000;
+  padding: 2rem;
+}
+
+.navigacija {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.meni {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.meni a {
+  color: #0f0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.uvod {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.opis {
+  max-width: 50%;
+}
+
+.dugme {
+  background-color: #0f0;
+  color: #000;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 1rem;
+  display: inline-block;
+}
+
+.slika img {
+  width: 200px;
+  border-radius: 50%;
+}
+
+.studije, .iskustva, .kontakt {
+  padding: 3rem 2rem;
+  background-color: #222;
+}
+
+.projekat {
+  margin-top: 2rem;
+}
+
+.projekat img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 10px;
+}
+.iskustvo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.profilna {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 500px;
+}
+
+input, textarea {
+  padding: 0.8rem;
+  border: none;
+  border-radius: 5px;
+}
+.futer {
+  background-color: #000;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #aaa;
+}
